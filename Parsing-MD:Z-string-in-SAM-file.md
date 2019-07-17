@@ -1,10 +1,11 @@
-What is MD:Z tag in SAM file?
+**What is MD:Z tag in SAM file?**
 
 > MD:Z: A string representation of the mismatched reference bases in the alignment. See SAM Tags format specification for details. Only present if SAM record is for an aligned read.
 
-How to read MD:Z tag in SAM file?
+**How to read MD:Z tag in SAM file?**
 
 1. MD:Z string only considers aligned regions, if the read is soft clipped, MD:Z tag starts at the aligned base.
+_Example_
 ```
 NB501055:59:HCF5YBGXB:1:21312:10386:18903	16	MTHFR	1475	44	1S149M	*	ATTTGAAGTCTTCGTTCTCCACCTCTCGGGAGAACCAAACCGGAATGGTCACAAAGTGACTTGCCTGCCCTGGAACGATGAGCCCCTGGCGGCTGAGACCAGCCTGCTGAAGGAGGAGCTGCTGCGGGTGAACCGCCAGGGCATCCTCAC	/EAA<<<AA/AA/E/E<AAEA/EE<E<AEAAAAEEEEEEEEEA/A//EEEEEEEEEEEEEEAEEE/EAEEEAAEEEE/EEE/EEEAEEEEEEEEEEEEEEEEEEEEEEEEEEEEEAEEEE<EEEEEEEEEEEEEEEEEEEEEEEEAAAAA	AS:i:279	XN:i:0	XM:i:3	XO:i:0	XG:i:0	NM:i:3	MD:Z:11T5T0T130	YT:Z:UU
 
@@ -28,4 +29,11 @@ Query  1414  CTGCGGGTGAACCGCCAGGGCATCCTCAC  1442
              |||||||||||||||||||||||||||||
 Sbjct  122   CTGCGGGTGAACCGCCAGGGCATCCTCAC  150
 
+```
+
+_Code_
+```
+# check starting point of the sequence, remove soft clipped bases and adjust for location
+if cigar[0][1] =="S":
+    start_pos -= cigar[0][0]
 ```
