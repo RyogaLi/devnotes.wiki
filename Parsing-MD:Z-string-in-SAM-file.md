@@ -37,3 +37,14 @@ _Code_
 if cigar[0][1] =="S":
     start_pos -= cigar[0][0]
 ```
+
+2. Split MD:Z string using regular expression mapping
+```
+# split the string into chunks with mutations 
+# input: 13C14T0T0G14
+# i.e ['13C', '14T', '0T', '0G']
+mdz = re.findall('.*?[.ATCG]', mdz)
+r = re.compile("([0-9]+)([a-zA-Z\^]+)")
+
+
+```
