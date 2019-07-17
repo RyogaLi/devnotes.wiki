@@ -43,8 +43,13 @@ if cigar[0][1] =="S":
 # split the string into chunks with mutations 
 # input: 13C14T0T0G14
 # i.e ['13C', '14T', '0T', '0G']
-mdz = re.findall('.*?[.ATCG]', mdz)
+import re
+mdz = "13C14T0T0G14"
+mdz = re.findall('.*?[.ATCG]', mdz) 
 r = re.compile("([0-9]+)([a-zA-Z\^]+)")
-
-
+# for each item in the list, separate the number and letter
+for i in mdz:
+  m = r.match(i)
+  match_len = m.group(1) # int
+  base = m.group(2)
 ```
