@@ -12,7 +12,9 @@ Sequence:ATTTGAAGTCTTCGTTCTCCACCTCTCGGGAGAACCAAACCGGAATGGTCACAAAGTGACTTGCCTGCCCT
 CIGAR: 1S149M
 MD:Z: 11T5T0T130
 
-Alignment: (Blast) Alignement starts at the second position. After the first 11 bp, reference is T and alt is C, then after 5bp, T>C T>C and 130bp mapped perfectly
+Alignment: (Blast) Alignement starts at the second position. 
+After the first 11 bp, reference is T and alt is C, then after 5bp, 
+T>C T>C and 130bp mapped perfectly
 
 Query  1294  TTTGAAGTCTTTGTTCTTTACCTCTCGGGAGAACCAAACCGGAATGGTCACAAAGTGACT  1353
              ||||||||||| |||||  |||||||||||||||||||||||||||||||||||||||||
