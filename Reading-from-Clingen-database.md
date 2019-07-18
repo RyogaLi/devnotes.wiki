@@ -25,7 +25,7 @@ print(data.decode("utf-8"))
 
 * Multiple alleles 
 
-```
+```python
 import http.client
 
 conn = http.client.HTTPSConnection("reg.genome.network")
@@ -38,3 +38,4 @@ data = res.read()
 print(data.decode("utf-8"))
 ```
 
+* Get 
