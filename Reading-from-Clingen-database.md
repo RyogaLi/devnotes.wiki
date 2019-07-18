@@ -9,8 +9,8 @@ Links
 Using python(3)
 
 * Basic command to get variants from Cligen using gene symbol
-```
 
+```python
 import http.client
 
 conn = http.client.HTTPSConnection("reg.genome.network")
