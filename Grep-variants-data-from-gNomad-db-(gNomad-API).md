@@ -2,7 +2,7 @@ Start from gene name, grep variants from gNomad db and convert to dataframe.
 
 1. Convert gene name to Ensembl ID
 
-```
+```python
 def ensemble_id(gene_name):
   """
   Convert gene name to ensembl ID
@@ -21,7 +21,7 @@ def ensemble_id(gene_name):
 
 2. Use Ensembl ID to grep data from gNomad webpage
 
-```
+```python
 def gnomad(gene_name):
   # convert gene name to ensembl ID 
   en_id = ensemble_id(gene_name)
