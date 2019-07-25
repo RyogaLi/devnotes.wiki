@@ -9,7 +9,7 @@ def ensemble_id(gene_name):
   If no ensembl id associated with the gene
   Return False
   """
-  server = "https://rest.ensembl.org"
+  server = "https://grch37.rest.ensembl.org" # use Grch37
   ext = "/xrefs/symbol/homo_sapiens/"+gene_name+"?"
   
   r = requests.get(server+ext, headers={ "Content-Type" : "application/json"}) 
